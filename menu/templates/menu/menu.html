@@ -1,0 +1,12 @@
+<h1>Food Menu</h1>
+
+{% for food in foods %}
+<h3>{{ food.name }}</h3>
+<p>{{ food.description }}</p>
+<p>₹{{ food.price }}</p>
+
+<a href="/order/{{ food.id }}/">
+<button>Order Now</button>
+</a>
+<hr>
+{% endfor %}
